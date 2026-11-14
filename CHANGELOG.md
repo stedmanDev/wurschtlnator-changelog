@@ -1,5 +1,9 @@
 # Wurschtln
 
+## 1.20.1
+
+Die Wurscht bringt zusammengehörige Wünsche in die richtige Reihenfolge und hält dazwischen stets ein wenig Luft.
+
 ## 1.20.0
 
 Die Wurscht gönnt sich frischen Schwung und bleibt auch bei kleinen Umwegen guter Dinge.
