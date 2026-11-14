@@ -1,5 +1,9 @@
 # Wurschtln
 
+## 1.20.0
+
+Die Wurscht gönnt sich frischen Schwung und bleibt auch bei kleinen Umwegen guter Dinge.
+
 ## 1.19.3
 
 Die Wurscht erkennt passende Gelegenheiten wieder richtig und bleibt nach einem verpassten Griff verlässlich dran.
