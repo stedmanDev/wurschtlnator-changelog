@@ -1,5 +1,9 @@
 # Wurschtln
 
+## 1.21.0
+
+Die Wurscht arbeitet deinen Wunschzettel der Reihe nach ab und behält dabei im Blick, was noch offen ist.
+
 ## 1.20.1
 
 Die Wurscht bringt zusammengehörige Wünsche in die richtige Reihenfolge und hält dazwischen stets ein wenig Luft.
