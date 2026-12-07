@@ -1,5 +1,9 @@
 # Wurschtln
 
+## 1.22.0
+
+Die Wurscht merkt sich, welche Ausführung du dir wünschst, lässt sich beim Suchen mehr Zeit und erklärt dir überall, was gerade noch fehlt.
+
 ## 1.21.0
 
 Die Wurscht arbeitet deinen Wunschzettel der Reihe nach ab und behält dabei im Blick, was noch offen ist.
